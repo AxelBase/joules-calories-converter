@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://joules-calories-converter.vercel.app/sitemap.xml

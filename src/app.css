@@ -1,0 +1,46 @@
+:root {
+    --pearl-blue: #102C54;
+    --pearl-blue-light: #1a407a;
+    --pearl-white: #f8f9fa;
+    --accent-glow: rgba(16, 44, 84, 0.15);
+    --transition-smooth: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f0f2f5;
+    color: var(--pearl-blue);
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Bubbly Card Style */
+.bubbly-card {
+    background: white;
+    border: none;
+    border-radius: 24px;
+    box-shadow: 0 10px 30px var(--accent-glow);
+    transition: var(--transition-smooth);
+}
+
+.bubbly-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(16, 44, 84, 0.2);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+    background: var(--pearl-blue);
+    border-radius: 10px;
+}
